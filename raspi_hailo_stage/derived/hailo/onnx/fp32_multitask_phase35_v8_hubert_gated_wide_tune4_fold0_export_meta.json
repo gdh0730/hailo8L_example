@@ -1,0 +1,20 @@
+{
+  "run_dir": "/mnt/c/Users/xrtwin/Desktop/Raspberry-Pi+Hailo-8/derived/results/fp32_multitask_phase35_v8_hubert_gated_wide_tune4",
+  "summary_json": "/mnt/c/Users/xrtwin/Desktop/Raspberry-Pi+Hailo-8/derived/results/fp32_multitask_phase35_v8_hubert_gated_wide_tune4/summary.json",
+  "checkpoint": "/mnt/c/Users/xrtwin/Desktop/Raspberry-Pi+Hailo-8/derived/results/fp32_multitask_phase35_v8_hubert_gated_wide_tune4/checkpoints/best_fold_0.pt",
+  "onnx_full": "/mnt/c/Users/xrtwin/Desktop/Raspberry-Pi+Hailo-8/derived/hailo/onnx/fp32_multitask_phase35_v8_hubert_gated_wide_tune4_fold0_full.onnx",
+  "onnx_audio_encoder": "/mnt/c/Users/xrtwin/Desktop/Raspberry-Pi+Hailo-8/derived/hailo/onnx/fp32_multitask_phase35_v8_hubert_gated_wide_tune4_fold0_audio_encoder.onnx",
+  "onnx_video_encoder": "/mnt/c/Users/xrtwin/Desktop/Raspberry-Pi+Hailo-8/derived/hailo/onnx/fp32_multitask_phase35_v8_hubert_gated_wide_tune4_fold0_video_encoder.onnx",
+  "opset": 17,
+  "arch": {
+    "in_audio": 1864,
+    "in_video": 1044,
+    "hidden_dim": 512,
+    "emb_dim": 256,
+    "n_emotions": 6,
+    "mode": "fusion",
+    "fusion_type": "gated",
+    "modality_dropout_p": 0.05,
+    "dropout": 0.2
+  }
+}

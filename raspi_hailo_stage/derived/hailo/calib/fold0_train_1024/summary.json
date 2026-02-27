@@ -1,0 +1,14 @@
+{
+  "manifest": "derived/manifests/manifest_multimodal_common6_av.jsonl",
+  "cache_dir": "derived/features/cache_v5_hubert",
+  "split_source": "derived/splits/groupkfold5_all/fold_0_train.txt",
+  "requested_max_samples": 1024,
+  "seed": 1337,
+  "collected": 1024,
+  "skipped_missing_feature": 0,
+  "out_dir": "/mnt/c/Users/xrtwin/Desktop/Raspberry-Pi+Hailo-8/derived/hailo/calib/fold0_train_1024",
+  "audio_dir": "/mnt/c/Users/xrtwin/Desktop/Raspberry-Pi+Hailo-8/derived/hailo/calib/fold0_train_1024/audio",
+  "video_dir": "/mnt/c/Users/xrtwin/Desktop/Raspberry-Pi+Hailo-8/derived/hailo/calib/fold0_train_1024/video",
+  "pair_dir": "/mnt/c/Users/xrtwin/Desktop/Raspberry-Pi+Hailo-8/derived/hailo/calib/fold0_train_1024/pairs",
+  "index_csv": "/mnt/c/Users/xrtwin/Desktop/Raspberry-Pi+Hailo-8/derived/hailo/calib/fold0_train_1024/index.csv"
+}

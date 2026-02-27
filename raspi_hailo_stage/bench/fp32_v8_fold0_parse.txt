@@ -1,0 +1,10 @@
+(hailo) Running command 'parse-hef' with 'hailortcli'
+Architecture HEF was compiled for: HAILO8L
+Network group name: fp32_v8_fold0, Single Context
+    Network name: fp32_v8_fold0/fp32_v8_fold0
+        VStream infos:
+            Input  fp32_v8_fold0/input_layer1 UINT8, NHWC(1x1x1864)
+            Input  fp32_v8_fold0/input_layer2 UINT8, NHWC(1x1x1044)
+            Output fp32_v8_fold0/conv9 UINT8, FCR(1x1x6)
+            Output fp32_v8_fold0/conv10 UINT8, FCR(1x1x2)
+            Output fp32_v8_fold0/conv11 UINT8, FCR(1x1x3)

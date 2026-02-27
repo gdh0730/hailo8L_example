@@ -1,0 +1,2 @@
+net_name,fps,hw_only_fps,num_of_frames,num_of_frames_hw_only,hw_latency,overall_latency,min_power,average_power,max_power
+resnet_v1_50,47.3894,47.3896,237,237,15.4416,,,,

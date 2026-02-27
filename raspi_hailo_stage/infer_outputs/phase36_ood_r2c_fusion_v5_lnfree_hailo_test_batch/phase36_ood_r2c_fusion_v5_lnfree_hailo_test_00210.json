@@ -1,0 +1,107 @@
+{
+  "hef": "/home/wormhole/work/raspi_hailo_stage/hefs/phase36_ood_r2c_fusion_v5_lnfree_hailo_test.hef",
+  "audio_npy": "/home/wormhole/work/raspi_hailo_stage/infer_inputs/phase36_ood_r2c_fusion_v5_lnfree_hailo_test_00210_audio.npy",
+  "video_npy": "/home/wormhole/work/raspi_hailo_stage/infer_inputs/phase36_ood_r2c_fusion_v5_lnfree_hailo_test_00210_video.npy",
+  "emotion_classes": [
+    "angry",
+    "disgust",
+    "fearful",
+    "happy",
+    "neutral",
+    "sad"
+  ],
+  "inputs": {
+    "input0": {
+      "name": "phase36_ood_r2c_fusion_v5_lnfree/input_layer1",
+      "shape": [
+        1,
+        1,
+        1,
+        1864
+      ],
+      "channels": 1864
+    },
+    "input1": {
+      "name": "phase36_ood_r2c_fusion_v5_lnfree/input_layer2",
+      "shape": [
+        1,
+        1,
+        1,
+        1044
+      ],
+      "channels": 1044
+    },
+    "audio_len": 1864,
+    "video_len": 1044,
+    "mapping_note": "matched_by_channel_size"
+  },
+  "output_vstreams": [
+    "phase36_ood_r2c_fusion_v5_lnfree/conv9",
+    "phase36_ood_r2c_fusion_v5_lnfree/conv10",
+    "phase36_ood_r2c_fusion_v5_lnfree/conv11"
+  ],
+  "outputs": {
+    "phase36_ood_r2c_fusion_v5_lnfree/conv10": {
+      "shape": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "logits": [
+        -1.42154061794281,
+        1.5451527833938599
+      ],
+      "probs": [
+        0.04895343891530982,
+        0.9510465610846902
+      ],
+      "argmax_index": 1
+    },
+    "phase36_ood_r2c_fusion_v5_lnfree/conv11": {
+      "shape": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "logits": [
+        0.6079257130622864,
+        -0.2582339346408844,
+        0.4465295374393463
+      ],
+      "probs": [
+        0.4402341543847122,
+        0.18514644503451158,
+        0.37461940058077636
+      ],
+      "argmax_index": 0
+    },
+    "phase36_ood_r2c_fusion_v5_lnfree/conv9": {
+      "shape": [
+        1,
+        1,
+        1,
+        6
+      ],
+      "logits": [
+        -2.714094638824463,
+        1.9341824054718018,
+        0.062392979860305786,
+        -0.4991438388824463,
+        -0.9982876777648926,
+        2.6828980445861816
+      ],
+      "probs": [
+        0.002801660796190576,
+        0.2925072425251663,
+        0.04500168806056169,
+        0.025665897951125595,
+        0.015580487715476023,
+        0.6184430229514798
+      ],
+      "argmax_index": 5,
+      "argmax_label": "sad"
+    }
+  }
+}

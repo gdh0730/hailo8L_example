@@ -1,0 +1,7 @@
+(hailo) Running command 'parse-hef' with 'hailortcli'
+Architecture HEF was compiled for: HAILO8L
+Network group name: resnet_v1_50, Multi Context - Number of contexts: 3
+    Network name: resnet_v1_50/resnet_v1_50
+        VStream infos:
+            Input  resnet_v1_50/input_layer1 UINT8, NHWC(224x224x3)
+            Output resnet_v1_50/softmax1 UINT8, NC(1000)
